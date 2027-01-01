@@ -1,0 +1,14 @@
+# Opcjonalny Modelfile gwarantujący stałe okno kontekstu (num_ctx=4096)
+# nawet wtedy, gdy klient korzysta z endpointu zgodnego z OpenAI (/v1/chat/completions).
+#
+# Użycie:
+#   ollama pull qwen2.5:7b
+#   ollama create voice-qwen2.5-7b -f Modelfile.voice
+#   (następnie w .env ustaw OLLAMA_MODEL=voice-qwen2.5-7b)
+
+FROM qwen2.5:7b
+
+PARAMETER num_ctx 4096
+PARAMETER temperature 0.4
+PARAMETER top_p 0.9
+PARAMETER repeat_penalty 1.1

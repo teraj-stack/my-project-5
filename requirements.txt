@@ -1,0 +1,4 @@
+pipecat-ai[livekit,silero,deepgram,cartesia,ollama]>=0.0.60
+httpx>=0.27.0
+python-dotenv>=1.0.1
+loguru>=0.7.2
